@@ -1,0 +1,28 @@
+###
+GET http://localhost:4000
+
+###
+GET http://localhost:4000/api/v1/access_token
+
+###
+POST http://localhost:4000/api/v1/stkpush
+Content-Type: application/json
+
+{
+    "phone":"254746886189",
+    "amount":1
+    
+}
+
+
+###
+GET http://localhost:4000/api/v1/transactions
+
+
+###
+GET http://localhost:4000/api/v1/transactions/ws_CO_231120261022293746886189
+
+###
+GET http://localhost:4000/api/v1/payments/ws_CO_021220261037040746886189
+
+
